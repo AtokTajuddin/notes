@@ -6,8 +6,6 @@ Kumpulan walkthrough mesin **HackTheBox** & tantangan **CTF** — fokus ke jalur
 
 -   __HTB — Connected__
 
-    ---
-
     **Linux · FreePBX · Medium**
 
     Enumerasi web, Blind SQLi (Manager endpoint), webshell, lalu privilege escalation lewat hook `incrond` sampai root.

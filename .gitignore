@@ -8,5 +8,8 @@ site/
 __pycache__/
 .DS_Store
 
+# Panduan pribadi (catatan lokal, tidak dipublikasikan)
+CARA-TAMBAH-WRITEUP.txt
+
 # Klon nested tak sengaja (repo 'notes' ter-clone ke dalam folder ini)
 notes/

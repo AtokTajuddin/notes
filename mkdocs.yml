@@ -58,5 +58,3 @@ nav:
   - Writeups:
       - writeups/index.md
       - "HTB — Connected": writeups/connected/index.md
-  - Catatan:
-      - catatan/index.md
