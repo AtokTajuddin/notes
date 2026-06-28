@@ -8,42 +8,45 @@ hide:
 
 # Catatan WU
 
-Kumpulan catatan teknologi, eksperimen, dan ide — ditulis supaya gampang dicari lagi nanti.
+Writeup CTF & HackTheBox, catatan teknologi, dan eksperimen keamanan — ditulis biar gampang dirujuk lagi.
+
+[Lihat Writeups](writeups/index.md){ .md-button .md-button--primary }
+[Catatan](catatan/index.md){ .md-button }
 
 </div>
 
+## Writeup terbaru
+
 <div class="grid cards" markdown>
 
--   :material-rocket-launch:{ .lg } __Mulai dari sini__
+-   __HTB — Connected__
 
     ---
 
-    Baru pertama ke sini? Lihat bagaimana catatan ini disusun dan dipakai.
+    Mesin FreePBX (Linux). Jalur: enumerasi web, Blind SQLi, webshell, lalu privilege escalation lewat hook `incrond` sampai root.
 
-    [:octicons-arrow-right-24: Buka catatan](catatan/index.md)
+    [Baca writeup](writeups/connected/index.md)
 
--   :material-laptop:{ .lg } __Teknologi & Linux__
+</div>
 
-    ---
+## Jelajahi
 
-    CachyOS, KDE Plasma, scripting, dan apa pun yang lagi dioprek.
+<div class="grid cards" markdown>
 
-    [:octicons-arrow-right-24: Lihat](catatan/index.md)
-
--   :material-lightbulb-on:{ .lg } __Ide & Eksperimen__
+-   __Writeups__
 
     ---
 
-    Catatan lepas, percobaan, dan hal-hal yang ingin diingat.
+    Walkthrough mesin HackTheBox & tantangan CTF, lengkap dengan langkah dan tangkapan layar.
 
-    [:octicons-arrow-right-24: Lihat](catatan/index.md)
+    [Semua writeup](writeups/index.md)
 
--   :material-pencil:{ .lg } __Cara menulis catatan__
+-   __Catatan__
 
     ---
 
-    Tambah halaman baru cukup dengan bikin file Markdown di folder `docs/`.
+    Linux, CachyOS, KDE Plasma, scripting, dan oprekan lain yang ingin diingat.
 
-    [:octicons-arrow-right-24: Panduan singkat](catatan/index.md)
+    [Buka catatan](catatan/index.md)
 
 </div>

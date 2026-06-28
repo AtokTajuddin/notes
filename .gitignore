@@ -7,3 +7,6 @@ site/
 # Lain-lain
 __pycache__/
 .DS_Store
+
+# Klon nested tak sengaja (repo 'notes' ter-clone ke dalam folder ini)
+notes/

@@ -1,32 +1,21 @@
 site_name: Catatan WU
-site_description: Catatan teknologi, eksperimen, dan ide oleh Atok Tajuddin.
+site_description: Writeup CTF & HackTheBox, catatan teknologi, dan eksperimen keamanan oleh Atok Tajuddin.
 site_author: Atok Tajuddin
-# Subdomain khusus untuk situs Catatan (di-deploy dari repo terpisah).
 site_url: https://notes.atokdin.space/
 
 theme:
   name: material
   language: id
   icon:
-    logo: material/notebook-edit-outline
+    logo: material/shield-lock-outline
   font:
     text: Inter
     code: JetBrains Mono
   palette:
-    # Mode terang = default permanen (tidak ikut setting OS, biar selalu nyaman)
-    - scheme: default
-      primary: teal
-      accent: deep orange
-      toggle:
-        icon: material/weather-night
-        name: Ganti ke mode gelap
-    # Mode gelap hanya muncul kalau tombol di header diklik
-    - scheme: slate
-      primary: teal
-      accent: deep orange
-      toggle:
-        icon: material/weather-sunny
-        name: Ganti ke mode terang
+    # Hanya mode terang — bersih & nyaman dibaca publik.
+    scheme: default
+    primary: teal
+    accent: deep orange
   features:
     - navigation.tabs
     - navigation.sections
@@ -66,5 +55,8 @@ plugins:
 
 nav:
   - Beranda: index.md
+  - Writeups:
+      - writeups/index.md
+      - "HTB — Connected": writeups/connected/index.md
   - Catatan:
       - catatan/index.md
