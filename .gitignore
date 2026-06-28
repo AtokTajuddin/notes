@@ -1,0 +1,9 @@
+# Lingkungan Python lokal
+.venv/
+
+# Hasil build MkDocs (dibangun otomatis oleh GitHub Actions)
+site/
+
+# Lain-lain
+__pycache__/
+.DS_Store
